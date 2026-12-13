@@ -146,12 +146,4 @@ drama-survey/
   49. ブラッサム（月～金 8:00／NHK総合）
   50. 青の花 器の森（月～木 22:45／NHK総合）
 
----
 
-## 5. Claude Code への実装指示プロンプト例
-この仕様書をプロジェクトルートに保存し、Claude Code で以下のように指示を出してください。
-
-```text
-SPEC.MD の仕様に基づいて、2026年秋ドラマのアンケートアプリ一式（index.php, submit.php, result.php, dramas.php, style.css）を作成してください。
-作成後、PHPのビルトインサーバー（php -S localhost:8000）を起動し、動作確認を行ってください。
-```
